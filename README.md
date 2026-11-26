@@ -33,10 +33,9 @@ The objective is to generate meaningful business insights and help financial ins
 ## Project Files
 - Dataset
 - SQL Queries
-- Excel Analysis
+- Excel Analysis [View Excel File] (https://drive.google.com/drive/folders/1Nl5nRnnaUi725uRSu3hbhcj65JEfGzvA?usp=drive_link)
 - Power BI Dashboard
 - Tableau Dashboard
-- Project Report
 
 ## Key Insights
 This project helps identify lending trends, loan performance, repayment patterns, and potential credit risks.
