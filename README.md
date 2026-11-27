@@ -33,7 +33,7 @@ The objective is to generate meaningful business insights and help financial ins
 ## Project Files
 - Dataset
 - SQL Queries
-- Excel Analysis [View Excel File] (https://drive.google.com/drive/folders/1Nl5nRnnaUi725uRSu3hbhcj65JEfGzvA?usp=drive_link)
+- Excel Analysis
 - Power BI Dashboard
 - Tableau Dashboard
 
